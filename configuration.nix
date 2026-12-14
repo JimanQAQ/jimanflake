@@ -4,6 +4,8 @@
 {
   imports = [
     ./hardware-configuration.nix
+    ./modules/desktop.nix
+    ./modules/immich.nix
   ];
 
   # ==========================================
@@ -230,6 +232,7 @@
 
     # Terminal and utilities
     vim
+    neovim
     wget
     curl
     git
